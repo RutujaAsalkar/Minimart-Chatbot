@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MiniMart ChatBot</title>
+    <link rel="stylesheet" href="{% static 'chatbot/css/chatbot.css' %}">
+</head>
+<body>
+
+<!-- Chat Button -->
+<div id="chatbot-btn">
+    <img src="{% static 'chatbot/images/bot.png' %}">
+</div>
+
+<!-- Chat Box -->
+<div id="chatbot-box">
+    <div class="header">MiniMart Assistant</div>
+    <div id="chat-area"></div>
+    <input type="text" id="msg" placeholder="Type a message...">
+</div>
+
+<script src="{% static 'chatbot/js/chatbot.js' %}"></script>
+</body>
+</html>
